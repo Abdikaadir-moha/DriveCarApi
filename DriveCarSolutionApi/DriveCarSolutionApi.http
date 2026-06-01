@@ -1,0 +1,6 @@
+@DriveCarSolutionApi_HostAddress = http://localhost:5136
+
+GET {{DriveCarSolutionApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
